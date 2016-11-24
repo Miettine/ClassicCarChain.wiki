@@ -8,9 +8,9 @@ Olen itse Windows-ihminen, joten neuvon tämän ensisijaisesti Windowsin käytt�
 
 - Lataa [Meteor](https://www.meteor.com/). On suositeltavaa että osaat ainakin sen perusteet. Tutorials-sivulla on ohjeita miten kehityksessä pääsee alkuun.
 
-- Lataa uusin versio geth-ohjelmasta (geth.exe). Sen avulla voit käynnistää koneellasi Ethereum-virtuaalikoneen, jolle Meteor-sovelluksesi puhuu. [Tällä sivulla](https://www.ethereum.org/cli) neuvotaan alustakohtainen asennus, riippuen käytätkö Windowsia, Linuxia tai Macia. Sinun on ajettava geth.exe komentorivillä monta kertaa, joten suosittelen, että sijoitat sen hakemistoon, joka aukeaa ensimmäisenä, kun komentorivikehote avataan. Itselläni tämä on käyttäjäkansion juuri: C:\Users\Lauri\geth.exe
+- Lataa uusin versio geth-ohjelmasta (geth.exe). Sen avulla voit käynnistää koneellasi Ethereum-virtuaalikoneen, jolle Meteor-sovelluksesi puhuu. [Tällä sivulla](https://www.ethereum.org/cli) neuvotaan alustakohtainen asennus, riippuen käytätkö Windowsia, Linuxia tai Macia. Näiden ohjeiden aikana sinun on ajettava geth.exe komentorivillä monta kertaa. Suosittelen, että sijoitat ohjelman hakemistoon, joka aukeaa ensimmäisenä kun komentorivikehote avataan. Itselläni tämä on käyttäjäkansion juuri: C:\Users\Lauri\geth.exe
 
-- Suosittelen, että otat käyttöön jonkin keinon jolla pystyt tarkastelemaan Ethereum-lohkoketjua. Tämä helpottaa elämääsi, koska pystyt etsimään tietoja lohkoketjusta paljon helpommin. Itse käytän ohjelmaa Ethereum Wallet. Voit myös käyttää ohjelmaa Mist, joka on ominaisuuksiltaan laajempi. On myös olemassa selaimessa tomiva Ethereum Wallet.
+- Ota käyttöön jonkin keino, jolla pystyt tarkastelemaan Ethereum-lohkoketjua. Itse käytän ohjelmaa Ethereum Wallet. Voit myös käyttää ohjelmaa Mist, joka on ominaisuuksiltaan laajempi. Ymmärtääkseni . On myös olemassa selaimessa tomiva Ethereum Wallet. Tämä Ethereum-lohkoketjujen ohjelmisto on aika sekavaa. Ymmärtääkseni kehittäjäyhteisö ei ole päässyt yksimielisyyteen siitä, minkä ohjelmien kehitys on kannattavinta. Itse olen tottunut käyttämään Ethereum Wallet:ia.
 
 ###Ohjeet
 
@@ -22,6 +22,19 @@ geth --dev --rpc --rpccorsdomain "http://localhost:3000"
 
 --rpc, --rpccorsdomain ja "http://localhost:3000" -komennoilla saat virtuaalikoneen puhumaan samaan porttiin kuin millä lopulta käynnistät Meteorin. Näin Meteor osaa kommunikoida verkkosi kanssa.
 
-2) Avaa Ethereum Wallet, luo tili jos sinulla ei vielä ole sellaista. Voit aivan yhtä hyvin antaa surkean ja helposti muistettavan salasanan, kuten "password". Kukaan muu ei tule hakkeroimaan verkkoasi ja vaikka onnistuisikin, pahimmassa tapauksessa hyökkääjä onnistuisi varastamaan tuhansia euroja monopolirahaa.
+2) Avaa Ethereum Wallet, ja luo tili. Voit aivan yhtä hyvin antaa surkean ja helposti muistettavan salasanan, kuten "password". Kukaan muu ulkomaailmassa ei edes kykene yhdistämään kehitysverkkoosi. Päätililläsi on kehitysverkossa aluksi 5 Eetteriä rahaa. Oikeassa Ethereum-verkossa tällä summalla olisi arvoa, ja voisit ostaa sillä oikeita hyödykkeitä. Testiverkossasi raha on täysin arvotonta.
 
-3) Avaa uusi komentorivikehote ja taas navigoi sillä paikkaan
+3) Seuraavaksi aloitat monopolirahan tuotannon. Avaa uusi komentorivikehote ja taas navigoi sillä paikkaan jossa geth.exe on. Kirjoita:
+
+geth --dev attach
+
+Näin saat Ethereum-virtuaalikoneen Javascript-konsolin käyntiin. Komentorivin pitäisi tulostaa merkki ">", mikä kuvaa tätä. Kirjoita tähän konsoliin komento:
+
+miner.start()
+
+Jonka vastaukseksi komentorivi tulostaa:
+
+true
+
+Käynnistit juuri lohkoketjuusi miner noden. Tämä ratkoo lohkoketjuusi uusien lohkojen tiivisteitä. Kun tietokoneesi onnistuu ratkaisemaan lohkon tiivisteen, saat siitä palkkioksi hieman lisää Eetteriä. Jos käyt seuraavan muutaman tunnin ajan katsomassa Ethereum Walletin näkymää, näet, että rahavarasi kasvavat hitaasti ajan myötä. Tässä ei ole pelkästään kyse rahan tuottamisesta, vaan tarivtset miner noden, jotta saat lähetettyä ketjuun uusia sopimuksia ja todennettua maksutapahtumia.
+
