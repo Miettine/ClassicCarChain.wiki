@@ -8,11 +8,11 @@ Olen itse Windows-ihminen, joten neuvon tämän ensisijaisesti Windowsin käytt�
 
 - Perusymmärrys lohkoketjutekniikasta. Tekniikka on hyvin outo luonteeltaan, ja voi vaatia päiväkausien opiskelua. Netistä löytää avuliasta materiaalia Googlella ja YouTubesta. Suosittelen, että aloitat opiskelemalla Bitcoinin tekniikan perusteet.
 
-- Lataa [Meteor](https://www.meteor.com/). On suositeltavaa että osaat ainakin sen perusteet. Tutorials-sivulla on ohjeita miten kehityksessä pääsee alkuun.
+- Lataa [Meteor](https://www.meteor.com/). On suositeltavaa että osaat ainakin sen perusteet. Tutorials-sivulla on ohjeita, miten kehityksessä pääsee alkuun.
 
 - Lataa uusin versio geth-ohjelmasta (geth.exe). Sen avulla voit käynnistää koneellasi Ethereum-virtuaalikoneen, jolle Meteor-sovelluksesi puhuu. [Tällä sivulla](https://www.ethereum.org/cli) neuvotaan alustakohtainen asennus, riippuen käytätkö Windowsia, Linuxia tai Macia. Näiden ohjeiden aikana sinun on ajettava geth.exe komentorivillä monta kertaa. Suosittelen, että sijoitat ohjelman hakemistoon, joka aukeaa ensimmäisenä kun komentorivikehote avataan. Itselläni tämä on käyttäjäkansion juuri: C:\Users\Lauri\geth.exe
 
-- Ota käyttöön jonkin keino, jolla pystyt tarkastelemaan Ethereum-lohkoketjua. Itse käytän ohjelmaa [Ethereum Wallet](https://www.ethereum.org/). Voit myös käyttää ohjelmaa Mist, joka on ominaisuuksiltaan laajempi. On myös olemassa selaimessa tomiva Ethereum Wallet. Ethereum-lohkoketjujen ohjelmisto on aika sekavaa. Ymmärtääkseni kehittäjäyhteisö ei ole päässyt yksimielisyyteen siitä, minkä ohjelmien kehitys on kannattavinta. Itse olen tottunut käyttämään Ethereum Wallet:ia.
+- Ota käyttöön jonkin keino, jolla pystyt tarkastelemaan Ethereum-lohkoketjua. Itse käytän ohjelmaa [Ethereum Wallet](https://www.ethereum.org/). Voit myös käyttää ohjelmaa Mist, joka on ominaisuuksiltaan laajempi. On myös olemassa selaimessa toimiva Ethereum Wallet. Ethereum-lohkoketjujen ohjelmisto on aika sekavaa. Ymmärtääkseni kehittäjäyhteisö ei ole päässyt yksimielisyyteen siitä, minkä ohjelmien kehitys on kannattavinta. Itse olen tottunut käyttämään Ethereum Wallet:ia.
 
 ###Ohjeet
 
