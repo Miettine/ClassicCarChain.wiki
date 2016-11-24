@@ -10,11 +10,11 @@ Olen itse Windows-ihminen, joten neuvon tämän ensisijaisesti Windowsin käytt�
 
 - Lataa uusin versio geth-ohjelmasta (geth.exe). Sen avulla voit käynnistää koneellasi Ethereum-virtuaalikoneen, jolle Meteor-sovelluksesi puhuu. [Tällä sivulla](https://www.ethereum.org/cli) neuvotaan alustakohtainen asennus, riippuen käytätkö Windowsia, Linuxia tai Macia. Näiden ohjeiden aikana sinun on ajettava geth.exe komentorivillä monta kertaa. Suosittelen, että sijoitat ohjelman hakemistoon, joka aukeaa ensimmäisenä kun komentorivikehote avataan. Itselläni tämä on käyttäjäkansion juuri: C:\Users\Lauri\geth.exe
 
-- Ota käyttöön jonkin keino, jolla pystyt tarkastelemaan Ethereum-lohkoketjua. Itse käytän ohjelmaa Ethereum Wallet. Voit myös käyttää ohjelmaa Mist, joka on ominaisuuksiltaan laajempi. Ymmärtääkseni . On myös olemassa selaimessa tomiva Ethereum Wallet. Tämä Ethereum-lohkoketjujen ohjelmisto on aika sekavaa. Ymmärtääkseni kehittäjäyhteisö ei ole päässyt yksimielisyyteen siitä, minkä ohjelmien kehitys on kannattavinta. Itse olen tottunut käyttämään Ethereum Wallet:ia.
+- Ota käyttöön jonkin keino, jolla pystyt tarkastelemaan Ethereum-lohkoketjua. Itse käytän ohjelmaa [Ethereum Wallet](https://www.ethereum.org/). Voit myös käyttää ohjelmaa Mist, joka on ominaisuuksiltaan laajempi. On myös olemassa selaimessa tomiva Ethereum Wallet. Ethereum-lohkoketjujen ohjelmisto on aika sekavaa. Ymmärtääkseni kehittäjäyhteisö ei ole päässyt yksimielisyyteen siitä, minkä ohjelmien kehitys on kannattavinta. Itse olen tottunut käyttämään Ethereum Wallet:ia.
 
 ###Ohjeet
 
-1) Käynnistä komentorivikehote. Navigoi komentorivissä paikkaan jossa geth-ohjelma on. Kirjoita tämä komento, niin saat testiverkon käyntiin:
+1. Käynnistä komentorivikehote. Navigoi komentorivissä paikkaan jossa geth-ohjelma on. Kirjoita tämä komento, niin saat testiverkon käyntiin:
 ```
 geth --dev --rpc --rpccorsdomain "http://localhost:3000"
 ```
@@ -22,26 +22,26 @@ geth --dev --rpc --rpccorsdomain "http://localhost:3000"
 
 --rpc, --rpccorsdomain ja "http://localhost:3000" -komennoilla saat virtuaalikoneen puhumaan samaan porttiin kuin millä lopulta käynnistät Meteorin. Näin Meteor osaa kommunikoida verkkosi kanssa.
 
-2) Avaa Ethereum Wallet, ja luo tili. Voit aivan yhtä hyvin antaa surkean ja helposti muistettavan salasanan, kuten "password". Kukaan muu ulkomaailmassa ei edes kykene yhdistämään kehitysverkkoosi. Päätililläsi on kehitysverkossa aluksi 5 Eetteriä rahaa. Oikeassa Ethereum-verkossa tällä summalla olisi arvoa, ja voisit ostaa sillä oikeita hyödykkeitä. Testiverkossasi raha on täysin arvotonta.
+2. Avaa Ethereum Wallet, ja luo tili. Voit aivan yhtä hyvin antaa surkean ja helposti muistettavan salasanan, kuten "password". Kukaan muu ulkomaailmassa ei edes kykene yhdistämään kehitysverkkoosi. Päätililläsi on kehitysverkossa aluksi 5 Eetteriä rahaa. Oikeassa Ethereum-verkossa tällä summalla olisi arvoa, ja voisit ostaa sillä oikeita hyödykkeitä. Testiverkossasi raha on täysin arvotonta.
 
-3) Seuraavaksi aloitat monopolirahan tuotannon. Avaa uusi komentorivikehote ja taas navigoi sillä paikkaan jossa geth.exe on. Kirjoita:
+3. Seuraavaksi aloitat monopolirahan tuotannon. Avaa uusi komentorivikehote ja taas navigoi sillä paikkaan jossa geth.exe on. Kirjoita:
 ```
 geth --dev attach
 ```
-Näin saat Ethereum-virtuaalikoneen Javascript-konsolin käyntiin. Komentorivin pitäisi tulostaa merkki ">", mikä kuvaa tätä. Kirjoita tähän konsoliin komento:
+Näin saat Ethereum-virtuaalikoneen Javascript-konsolin käyntiin. Kirjoita tähän konsoliin komento:
 ```
 miner.start()
 ```
-Käynnistit juuri lohkoketjuusi miner noden. Tämä ratkoo l4ohkoketjuusi uusien lohkojen tiivisteitä. Kun tietokoneesi onnistuu ratkaisemaan lohkon tiivisteen, saat siitä palkkioksi hieman lisää Eetteriä. Jos käyt seuraavan muutaman tunnin ajan katsomassa Ethereum Walletin näkymää, näet, että rahavarasi kasvavat hitaasti ajan myötä. Tässä ei ole pelkästään kyse rahan tuottamisesta, vaan tarvitset miner noden, jotta saat lähetettyä ketjuun uusia sopimuksia ja todennettua maksutapahtumia.
+Käynnistit juuri lohkoketjuusi miner noden. Tämä ratkoo lohkoketjuusi uusien lohkojen tiivisteitä. Kun tietokoneesi onnistuu ratkaisemaan lohkon tiivisteen, saat siitä palkkioksi hieman lisää Eetteriä. Jos käyt seuraavan muutaman tunnin ajan katsomassa Ethereum Walletin näkymää, näet, että rahavarasi kasvavat hitaasti ajan myötä. Tässä ei ole pelkästään kyse rahan tuottamisesta, vaan tarvitset miner noden, jotta saat lähetettyä ketjuun uusia sopimuksia ja todennettua maksutapahtumia.
 
-4) Tee uusi Meteor-sovellus. Seuraavat ohjeet käyttävät [tätä ohjetta](https://github.com/ethereum/wiki/wiki/Dapp-using-Meteor) lähteenä. Lisää sovellukseesi paketti ethereum:web3. Tämä on Meteoria varten tehty Javascript-rajapinta, joka osaa puhua Ethereum-virtuaalikoneelle.
+4. Tee uusi Meteor-sovellus. Seuraavat ohjeet käyttävät [tätä ohjetta](https://github.com/ethereum/wiki/wiki/Dapp-using-Meteor) lähteenä. Lisää sovellukseesi paketti ethereum:web3. Tämä on Meteoria varten tehty Javascript-rajapinta, joka osaa puhua Ethereum-virtuaalikoneelle.
 
 Luo Meteoria varten lib-kansioon init.js, johon kirjoitat seuraavan koodin:
 ```
 if(typeof web3 === 'undefined')
     web3 = new Web3(new Web3.providers.HttpProvider('http://localhost:8545'));
 ```
-5) Mene selaimella sivulle http://localhost:3000 . Kirjoita selainkonsoliisi seuraava komento: 
+5. Mene selaimella sivulle http://localhost:3000 . Kirjoita selainkonsoliisi seuraava komento: 
 ```
 web3.eth.accounts
 ```
@@ -53,4 +53,4 @@ Tilinumeroiden pitäisi olla sama kuin Ethereum Walletilla näkemäsi tilinumero
 
 ###Entä mitä nyt?
 
-Etsi netistä lohkoketjuista kertovia artikkeleja, niin saat ideoita, mitä sovelluksia voit tehdä. Tutki web3-rajapintoja. Kirjoita Ethereum-älykkäitä sopimuksia. Käytä luovuuttasi, ja tee jokin häikäisevän hieno sovellus Meteorilla! Lohkoketjutietokanta on ihmeellinen tulevaisuuden tekniikka. Mahdollisuudet ovat rajattomia!
+Etsi netistä lohkoketjuista kertovia artikkeleja, niin saat ideoita, mitä sovelluksia voit tehdä. Tutki [web3-rajapintoja](https://github.com/ethereum/wiki/wiki/JavaScript-API). Kirjoita Ethereum-älykkäitä sopimuksia. Käytä luovuuttasi, ja tee jokin häikäisevän hieno sovellus Meteorilla! Lohkoketjutietokanta on ihmeellinen tulevaisuuden tekniikka. Mahdollisuudet ovat rajattomia!
