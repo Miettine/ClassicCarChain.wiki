@@ -6,6 +6,8 @@ Olen itse Windows-ihminen, joten neuvon tämän ensisijaisesti Windowsin käytt�
 
 ###Tarvitset alkuun päästäksesi seuraavat ohjelmat, tiedot ja taidot:
 
+- Perusymmärrys lohkoketjutekniikasta. Tekniikka on hyvin outo luonteeltaan, ja voi vaatia päiväkausien opiskelua. Netistä löytää avuliasta materiaalia Googlella ja YouTubesta. Suosittelen, että aloitat opiskelemalla Bitcoinin tekniikan perusteet.
+
 - Lataa [Meteor](https://www.meteor.com/). On suositeltavaa että osaat ainakin sen perusteet. Tutorials-sivulla on ohjeita miten kehityksessä pääsee alkuun.
 
 - Lataa uusin versio geth-ohjelmasta (geth.exe). Sen avulla voit käynnistää koneellasi Ethereum-virtuaalikoneen, jolle Meteor-sovelluksesi puhuu. [Tällä sivulla](https://www.ethereum.org/cli) neuvotaan alustakohtainen asennus, riippuen käytätkö Windowsia, Linuxia tai Macia. Näiden ohjeiden aikana sinun on ajettava geth.exe komentorivillä monta kertaa. Suosittelen, että sijoitat ohjelman hakemistoon, joka aukeaa ensimmäisenä kun komentorivikehote avataan. Itselläni tämä on käyttäjäkansion juuri: C:\Users\Lauri\geth.exe
