@@ -36,5 +36,24 @@ Jonka vastaukseksi komentorivi tulostaa:
 
 true
 
-Käynnistit juuri lohkoketjuusi miner noden. Tämä ratkoo lohkoketjuusi uusien lohkojen tiivisteitä. Kun tietokoneesi onnistuu ratkaisemaan lohkon tiivisteen, saat siitä palkkioksi hieman lisää Eetteriä. Jos käyt seuraavan muutaman tunnin ajan katsomassa Ethereum Walletin näkymää, näet, että rahavarasi kasvavat hitaasti ajan myötä. Tässä ei ole pelkästään kyse rahan tuottamisesta, vaan tarivtset miner noden, jotta saat lähetettyä ketjuun uusia sopimuksia ja todennettua maksutapahtumia.
+Käynnistit juuri lohkoketjuusi miner noden. Tämä ratkoo l4ohkoketjuusi uusien lohkojen tiivisteitä. Kun tietokoneesi onnistuu ratkaisemaan lohkon tiivisteen, saat siitä palkkioksi hieman lisää Eetteriä. Jos käyt seuraavan muutaman tunnin ajan katsomassa Ethereum Walletin näkymää, näet, että rahavarasi kasvavat hitaasti ajan myötä. Tässä ei ole pelkästään kyse rahan tuottamisesta, vaan tarvitset miner noden, jotta saat lähetettyä ketjuun uusia sopimuksia ja todennettua maksutapahtumia.
 
+4) Tee uusi Meteor-sovellus. Seuraavat ohjeet käyttävät tätä ohjetta lähteenä. Lisää siihen paketti ethereum:web3. Tämä on Meteoria varten tehty Javascript-rajapinta, joka osaa puhua Ethereum-virtuaalikoneelle.
+
+Luo Meteoria varten lib-kansioon init.js, johon kirjoitat seuraavan koodin:
+
+
+
+5) Mene selaimella sivulle http://localhost:3000 . Kirjoita selainkonsoliisi seuraava komento: 
+```
+web3.eth.accounts
+```
+Vastaukseksi konsoli tulostaa kaikki Ethereumissa olevat tilinumerosi:
+```
+['0x5DCF765d1e2AcBad891Fd6143149D051EB300038', '0x7F42eC997E1b81A0a09FED2Cc7dD20af2a0041Cd']
+```
+Tilinumeroiden pitäisi olla sama kuin Ethereum Walletilla näkemäsi tilinumerot. Jos onnistut tässä, tiedät että olet onnistuneesti implementoinut Meteor Dapp:n.
+
+###Entä mitä nyt?
+
+Etsi netistä lohkoketjuista kertovia artikkeleja, niin saat ideoita, mitä sovelluksia voit tehdä. Tutki web3-rajapintoja. Kirjoita Ethereum-älykkäitä sopimuksia. Käytä luovuuttasi, ja tee jokin häikäisevän hieno sovellus Meteorilla! Lohkoketjutietokanta on ihmeellinen tulevaisuuden tekniikka. Mahdollisuudet ovat rajattomia!
