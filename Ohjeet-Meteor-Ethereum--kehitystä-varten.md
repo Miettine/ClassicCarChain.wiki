@@ -16,7 +16,8 @@ Olen itse Windows-ihminen, joten neuvon tämän ensisijaisesti Windowsin käytt�
 
 ###Ohjeet
 
-1. Käynnistä komentorivikehote. Navigoi komentorivissä paikkaan jossa geth-ohjelma on. Kirjoita tämä komento, niin saat testiverkon käyntiin:
+#### 1) Luo Ethereum-testiverkko
+Käynnistä komentorivikehote. Navigoi komentorivissä paikkaan jossa geth-ohjelma on. Kirjoita tämä komento, niin saat testiverkon käyntiin:
 ```
 geth --dev --rpc --rpccorsdomain "http://localhost:3000"
 ```
@@ -24,9 +25,13 @@ geth --dev --rpc --rpccorsdomain "http://localhost:3000"
 
 --rpc, --rpccorsdomain ja "http://localhost:3000" -komennoilla saat virtuaalikoneen puhumaan samaan porttiin kuin millä lopulta käynnistät Meteorin. Näin Meteor osaa kommunikoida verkkosi kanssa.
 
-2. Avaa Ethereum Wallet, ja luo tili. Voit aivan yhtä hyvin antaa surkean ja helposti muistettavan salasanan, kuten "password". Kukaan muu ulkomaailmassa ei edes kykene yhdistämään kehitysverkkoosi. Päätililläsi on kehitysverkossa aluksi 5 Eetteriä rahaa. Oikeassa Ethereum-verkossa tällä summalla olisi arvoa, ja voisit ostaa sillä oikeita hyödykkeitä. Testiverkossasi raha on täysin arvotonta.
+#### 2) Tee Ethereum Wallet -tili
 
-3. Seuraavaksi aloitat monopolirahan tuotannon. Avaa uusi komentorivikehote ja taas navigoi sillä paikkaan jossa geth.exe on. Kirjoita:
+Avaa Ethereum Wallet, ja luo tili. Voit aivan yhtä hyvin antaa surkean ja helposti muistettavan salasanan, kuten "password". Kukaan muu ulkomaailmassa ei edes kykene yhdistämään kehitysverkkoosi. Päätililläsi on kehitysverkossa aluksi 5 Eetteriä rahaa. Oikeassa Ethereum-verkossa tällä summalla olisi arvoa, ja voisit ostaa sillä oikeita hyödykkeitä. Testiverkossasi raha on täysin arvotonta.
+
+#### 3) Käynnistä Miner Node
+
+Seuraavaksi aloitat monopolirahan tuotannon. Avaa uusi komentorivikehote ja taas navigoi sillä paikkaan jossa geth.exe on. Kirjoita:
 ```
 geth --dev attach
 ```
@@ -36,14 +41,17 @@ miner.start()
 ```
 Käynnistit juuri lohkoketjuusi miner noden. Tämä ratkoo lohkoketjuusi uusien lohkojen tiivisteitä. Kun tietokoneesi onnistuu ratkaisemaan lohkon tiivisteen, saat siitä palkkioksi hieman lisää Eetteriä. Jos käyt seuraavan muutaman tunnin ajan katsomassa Ethereum Walletin näkymää, näet, että rahavarasi kasvavat hitaasti ajan myötä. Tässä ei ole pelkästään kyse rahan tuottamisesta, vaan tarvitset miner noden, jotta saat lähetettyä ketjuun uusia sopimuksia ja todennettua maksutapahtumia.
 
-4. Tee uusi Meteor-sovellus. Seuraavat ohjeet käyttävät [tätä ohjetta](https://github.com/ethereum/wiki/wiki/Dapp-using-Meteor) lähteenä. Lisää sovellukseesi paketti ethereum:web3. Tämä on Meteoria varten tehty Javascript-rajapinta, joka osaa puhua Ethereum-virtuaalikoneelle.
+#### 4) Valmistele Meteor yhteyttä varten
+
+Seuraavat ohjeet käyttävät [tätä ohjetta](https://github.com/ethereum/wiki/wiki/Dapp-using-Meteor) lähteenä. Lisää sovellukseesi paketti ethereum:web3. Tämä on Meteoria varten tehty Javascript-rajapinta, joka osaa puhua Ethereum-virtuaalikoneelle.
 
 Luo Meteoria varten lib-kansioon init.js, johon kirjoitat seuraavan koodin:
 ```
 if(typeof web3 === 'undefined')
     web3 = new Web3(new Web3.providers.HttpProvider('http://localhost:8545'));
 ```
-5. Mene selaimella sivulle http://localhost:3000 . Kirjoita selainkonsoliisi seuraava komento: 
+#### 5) Testaa yhteys
+Mene internet-selaimella sivulle http://localhost:3000 . Kirjoita selainkonsoliisi seuraava komento: 
 ```
 web3.eth.accounts
 ```
