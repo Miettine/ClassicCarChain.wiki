@@ -15,9 +15,9 @@ Olen itse Windows-ihminen, joten neuvon tämän ensisijaisesti Windowsin käytt�
 ###Ohjeet
 
 1) Käynnistä komentorivikehote. Navigoi komentorivissä paikkaan jossa geth-ohjelma on. Kirjoita tämä komento, niin saat testiverkon käyntiin:
-
+```
 geth --dev --rpc --rpccorsdomain "http://localhost:3000"
-
+```
 --dev -lipulla saat testiverkon käyntiin. Testiverkko on suljettu, eli sinne ei varmasti pääse ketään muuta temmeltämään.
 
 --rpc, --rpccorsdomain ja "http://localhost:3000" -komennoilla saat virtuaalikoneen puhumaan samaan porttiin kuin millä lopulta käynnistät Meteorin. Näin Meteor osaa kommunikoida verkkosi kanssa.
@@ -25,34 +25,31 @@ geth --dev --rpc --rpccorsdomain "http://localhost:3000"
 2) Avaa Ethereum Wallet, ja luo tili. Voit aivan yhtä hyvin antaa surkean ja helposti muistettavan salasanan, kuten "password". Kukaan muu ulkomaailmassa ei edes kykene yhdistämään kehitysverkkoosi. Päätililläsi on kehitysverkossa aluksi 5 Eetteriä rahaa. Oikeassa Ethereum-verkossa tällä summalla olisi arvoa, ja voisit ostaa sillä oikeita hyödykkeitä. Testiverkossasi raha on täysin arvotonta.
 
 3) Seuraavaksi aloitat monopolirahan tuotannon. Avaa uusi komentorivikehote ja taas navigoi sillä paikkaan jossa geth.exe on. Kirjoita:
-
+```
 geth --dev attach
-
+```
 Näin saat Ethereum-virtuaalikoneen Javascript-konsolin käyntiin. Komentorivin pitäisi tulostaa merkki ">", mikä kuvaa tätä. Kirjoita tähän konsoliin komento:
-
+```
 miner.start()
-
-Jonka vastaukseksi komentorivi tulostaa:
-
-true
-
+```
 Käynnistit juuri lohkoketjuusi miner noden. Tämä ratkoo l4ohkoketjuusi uusien lohkojen tiivisteitä. Kun tietokoneesi onnistuu ratkaisemaan lohkon tiivisteen, saat siitä palkkioksi hieman lisää Eetteriä. Jos käyt seuraavan muutaman tunnin ajan katsomassa Ethereum Walletin näkymää, näet, että rahavarasi kasvavat hitaasti ajan myötä. Tässä ei ole pelkästään kyse rahan tuottamisesta, vaan tarvitset miner noden, jotta saat lähetettyä ketjuun uusia sopimuksia ja todennettua maksutapahtumia.
 
-4) Tee uusi Meteor-sovellus. Seuraavat ohjeet käyttävät tätä ohjetta lähteenä. Lisää siihen paketti ethereum:web3. Tämä on Meteoria varten tehty Javascript-rajapinta, joka osaa puhua Ethereum-virtuaalikoneelle.
+4) Tee uusi Meteor-sovellus. Seuraavat ohjeet käyttävät [tätä ohjetta](https://github.com/ethereum/wiki/wiki/Dapp-using-Meteor) lähteenä. Lisää sovellukseesi paketti ethereum:web3. Tämä on Meteoria varten tehty Javascript-rajapinta, joka osaa puhua Ethereum-virtuaalikoneelle.
 
 Luo Meteoria varten lib-kansioon init.js, johon kirjoitat seuraavan koodin:
-
-
-
+```
+if(typeof web3 === 'undefined')
+    web3 = new Web3(new Web3.providers.HttpProvider('http://localhost:8545'));
+```
 5) Mene selaimella sivulle http://localhost:3000 . Kirjoita selainkonsoliisi seuraava komento: 
 ```
 web3.eth.accounts
 ```
-Vastaukseksi konsoli tulostaa kaikki Ethereumissa olevat tilinumerosi:
+Vastaukseksi konsoli tulostaa kaikki Ethereumissa olevat tilinumerosi, esimerkiksi:
 ```
 ['0x5DCF765d1e2AcBad891Fd6143149D051EB300038', '0x7F42eC997E1b81A0a09FED2Cc7dD20af2a0041Cd']
 ```
-Tilinumeroiden pitäisi olla sama kuin Ethereum Walletilla näkemäsi tilinumerot. Jos onnistut tässä, tiedät että olet onnistuneesti implementoinut Meteor Dapp:n.
+Tilinumeroiden pitäisi olla sama kuin Ethereum Walletilla näkemäsi tilinumerot. Jos onnistut tässä, tiedät että olet onnistuneesti implementoinut Meteorin ja Ethereumin välisen yhteyden.
 
 ###Entä mitä nyt?
 
