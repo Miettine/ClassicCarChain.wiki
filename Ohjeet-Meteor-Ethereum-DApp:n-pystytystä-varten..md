@@ -1,6 +1,6 @@
-Tämän ohjeen tavoitteena on neuvoa lukijalle, kuinka Meteor-sovelluskehyksellä tehty verkkosivu saadaan kommunikoimaan Ethereum-lohkoketjun kanssa. Itse olen aloitteleva Meteor, sekä Ethereum älykkäiden sopimusten kehittäjä. Minulla ei ole valtavasti kokemusta kummastakaan, eli voin korkeintaan opastaa sinut alkuun.
+Tämän ohjeen tavoitteena on neuvoa lukijalle, kuinka Meteor-sovelluskehyksellä tehty verkkosivu saadaan kommunikoimaan Ethereum-lohkoketjun kanssa. Itse olen aloitteleva kehittäjä Meteorin, sekä Ethereumin älykkäiden sopimusten parissa. Minulla ei ole valtavasti kokemusta kummastakaan, eli voin korkeintaan opastaa sinut alkuun.
 
-Tämä ohje on lähinnä kehitystä ja prototyyppisovellusta varten. Neuvon sinulle, miten saat Ethereum-testiverkon käynnistymään paikallisella koneellasi. Se, miten saat sovelluksesi näkymään ulkomaailmaan, on asia erikseen (hävettää myöntää, etten ole itsekään tutustunut tähän vielä).
+Tämä ohje on lähinnä kehitystä ja prototyyppisovellusta varten. Neuvon sinulle, miten saat Ethereum-testiverkon käynnistymään paikallisella koneellasi.
 
 Olen itse Windows-ihminen, joten neuvon tämän ensisijaisesti Windowsin käyttäjän näkökulmasta.
 
