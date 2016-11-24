@@ -51,7 +51,7 @@ Vastaukseksi konsoli tulostaa kaikki Ethereumissa olevat tilinumerosi, esimerkik
 ```
 ['0x5DCF765d1e2AcBad891Fd6143149D051EB300038', '0x7F42eC997E1b81A0a09FED2Cc7dD20af2a0041Cd']
 ```
-Tilinumeroiden pitäisi olla sama kuin Ethereum Walletilla näkemäsi tilinumerot. Jos onnistut tässä, tiedät että olet onnistuneesti implementoinut Meteorin ja Ethereumin välisen yhteyden.
+Jos onnistut tässä, tiedät että olet onnistuneesti implementoinut Meteorin ja Ethereumin välisen yhteyden.
 
 ###Entä mitä nyt?
 
