@@ -1,5 +1,3 @@
-# Päiväkirja
-
 ### 1.	Työn yleistilanne ja edistyminen (12. – 25.9.2016)
 
 -	Pidettiin aloituspalaveri, projektin tavoitteista ja aikataulusta puhuttu
