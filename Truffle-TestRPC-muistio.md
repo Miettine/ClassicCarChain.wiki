@@ -46,3 +46,11 @@ Käytin kokeilemisseen vanhaa Mist-versiota 0.8.5. Onko mahdollista, että Mist 
 
 Toivottavasti toimii...
 
+... Ei se auttanut. Sama virhe
+
+Kokeilin vastaavaa ethereum walletilla. Sama virhe sielläkin.
+---
+
+
+
+
