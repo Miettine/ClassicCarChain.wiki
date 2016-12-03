@@ -82,6 +82,5 @@ Olisi melko tärkeä ymmärtää miten haen smart contractin tietoja ja miten vu
 - Sprint 2 on saatava valmiiksi. Suunnitelmani on, että teen yksinkertaisen version älykkäästä sopimuksesta ja teen Meteorilla yksinkertaisen käyttöliittymän, jolla pystyy kutsumaan sopimusta ja kirjoittamaan siihen.
 
 ### 18.	Muuta (muutokset ja ongelmat)
-- 
-
+- Älykkäiden sopimusten testaus on yksinkertaisesti liian hidasta. Lohkon tiivisteen laskeminen kestää koneellani 15 minuuttia. Sain Junction Hackathonissa vinkin ohjelmasta [TestRPC](https://github.com/ethereumjs/testrpc), Node-palvelimella pyörivä ohjelma, jolla voi mukailla Ethereum-verkon toimintaa. Asennus hieman hankalaa ja monimutkaista Windowsilla, kun täytyy asentaa paljon tavaraa mitä ei Windowsissa ole out-of-the-box. Tätä kirjoittaessa odotan asennuksen päättymistä. Toivottavasti onnistuu...
 ---
