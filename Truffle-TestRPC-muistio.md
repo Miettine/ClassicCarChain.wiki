@@ -5,3 +5,10 @@ Truffle vaatii Ethereum clientin toimiakseen. Ethereum client on joko TestRPC ke
 Truffle on sovelluskehys, jossa on mukana contractien kääntäminen ja automaattisten testien ajaminen. En usko että tarvitsen tämän kokoisessa projektissa testien ajamista. Tämä ei ole mikään laaja tuotanto, jossa tulen tekemään satojen koodirivien pituisia Solidity sopimuksia ja kirjastoja. Tähän työhön kuuluu loppujen lopuksi vain yksi sopimus. Voin aivan yhtä hyvin kääntää sopimukseni Solidity-online compilerissa. Epäilen, että Trufflesta saamani hyöty jää pieneksi. 
 
 Huomattava ongelma työskentelyssäni on Ethereum-testiverkossa kokemani hitaus. Kuulemani mukaan TestRPC:llä maksutapahtumia ja kutsuja voi tehdä välittömästi, eikä tarvitse odottaa tiivisteiden ratkaisemista. Luulen että TestRPC on asia johon minun kannattaa panostaa.
+
+Saisinkohan jotenkin sidottua TestRPC:n ethereum walletiin? Saisinkohan ajettua komentoja testrpc:llä?
+
+http://ethereum.stackexchange.com/questions/10104/trying-to-connect-mist-ethereum-wallet-with-testrpc
+
+Mistin voi ilmeisesti käynnistää terminaalilla, ja sille voi kertoa rpc-portin tähän tyyliin:
+
