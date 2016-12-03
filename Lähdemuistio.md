@@ -1,0 +1,1 @@
+http://truffleframework.com/docs/getting_started/contracts
