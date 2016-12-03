@@ -22,7 +22,7 @@ testrpc tulostaa haarukoidun lohkoketjun osoitteen (vai miksi sitä pitäisi kut
 Listening on http://localhost:8546
 
 3) Käynnistä Mist komennolla:
-Mist --rpc "http://localhost:8546"
+Mist --rpc localhost:8546
 
 Tulee error, koska mistillä ei ole pääsyä siihen?
 
