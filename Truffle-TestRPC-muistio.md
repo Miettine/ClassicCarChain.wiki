@@ -8,7 +8,22 @@ Huomattava ongelma työskentelyssäni on Ethereum-testiverkossa kokemani hitaus.
 
 Saisinkohan jotenkin sidottua TestRPC:n ethereum walletiin? Saisinkohan ajettua komentoja testrpc:llä?
 
+Mistin voi ilmeisesti käynnistää terminaalilla, ja sille voi kertoa rpc-portin tähän tyyliin:
 http://ethereum.stackexchange.com/questions/10104/trying-to-connect-mist-ethereum-wallet-with-testrpc
 
-Mistin voi ilmeisesti käynnistää terminaalilla, ja sille voi kertoa rpc-portin tähän tyyliin:
+####Kokeilu:
+
+1) Käynnistä geth-testiverkko
+
+2) Käynnistä testrpc ja tee haarukka (heh) geth-solmustasi (suomenkieli on huvittavaa ohjelmistokehityksessä).
+
+testrpc tulostaa haarukoidun lohkoketjun osoitteen (vai miksi sitä pitäisi kutsua). Esim:
+
+Listening on http://localhost:8546
+
+3) Käynnistä Mist komennolla:
+Mist --rpc "http://localhost:8546"
+
+Tulee error, koska mistillä ei ole pääsyä siihen?
+
 
