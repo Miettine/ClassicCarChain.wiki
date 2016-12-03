@@ -26,4 +26,23 @@ Mist --rpc localhost:8546
 
 Tulee error, koska mistillä ei ole pääsyä siihen?
 
+---
+
+https://karl.tech/intro-guide-to-ethereum-testnets/
+
+---
+
+https://medium.com/@ConsenSys/a-101-noob-intro-to-programming-smart-contracts-on-ethereum-695d15c1dab4#.fesa12gn5
+
+---
+
+Sain TestRPC:n käyntiin ja sain Mistin käynnistämään testRPC:n. Tulee kumminkin virheilmoitus, aina kun yritän tehdä lohkoketjulle jotain:
+
+message: 'Error: RPC method personal_signAndSendTransaction not supported.
+
+TestRPC:ssä on tuettu komento eth_sendTransaction ja eth_sendRawTransaction.
+
+Käytin kokeilemisseen vanhaa Mist-versiota 0.8.5. Onko mahdollista, että Mist yrittää käyttää vanhentuneita komentoja, joita ei ole TestRPC:ssä? Kokeilen päivittää Mistin uusimpaan versioon 0.8.7
+
+Toivottavasti toimii...
 
