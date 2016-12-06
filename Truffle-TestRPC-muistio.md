@@ -74,3 +74,10 @@ Tämän jälkeen avaa toinen git bash, ja aja testit:
 
 truffle test
 
+---
+
+http://ethereum.stackexchange.com/questions/5743/all-cases-when-solidity-compiles-to-invalid-jump-destination
+
+Hyvä tietää: throw -komento peruu kaikki maksutapahtuman tilimuutokset. Se saa myös aikaan laittoman hyppypaikan (jump destination).
+
+---
