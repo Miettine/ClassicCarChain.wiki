@@ -56,5 +56,21 @@ http://truffleframework.com/docs/getting_started/installation
 
 Trufflen oppaan mukaan Trufflea kannattaa käyttää Git BASHilla sen sijaan, että käyttäisi komentorivillä. Kun testasin, niin GitBASH oikeasti tekikin jotain. Komentorivi ei toiminut.
 
+---
 
+Jos nyt haluat käyttää trufflea testaamiseen, joudut opettelemaan Mocha-sovelluskehyksen.
+
+http://truffleframework.com/docs/getting_started/testing
+
+En yksinkertaisesti voi odottaa 15 min per tapahtuma testiverkossani. Luulen että tämä on pienempi vaiva, ja sitäpaitsi hyvin hyödyllistä oppia ohjelmistotestausta työelämääkin varten.
+
+---
+
+Kun käynnistät trufflen, aja GitBashissä ensin:
+
+testrpc
+
+Tämän jälkeen avaa toinen git bash, ja aja testit:
+
+truffle test
 
