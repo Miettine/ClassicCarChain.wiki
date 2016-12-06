@@ -52,6 +52,9 @@ Kokeilin vastaavaa ethereum walletilla. Sama virhe sielläkin.
 
 ---
 
+http://truffleframework.com/docs/getting_started/installation
+
+Trufflen oppaan mukaan Trufflea kannattaa käyttää Git BASHilla sen sijaan, että käyttäisi komentorivillä. Kun testasin, niin GitBASH oikeasti tekikin jotain. Komentorivi ei toiminut.
 
 
 
