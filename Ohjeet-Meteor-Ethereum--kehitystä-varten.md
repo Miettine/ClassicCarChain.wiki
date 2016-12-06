@@ -1,3 +1,5 @@
+#### Tehty Asiantuntijaviestintä-opintojaksoa varten.
+
 Tämän ohjeen tavoitteena on neuvoa lukijalle, kuinka Meteor-sovelluskehyksellä tehty verkkosivu saadaan kommunikoimaan Ethereum-lohkoketjun kanssa. Itse olen aloitteleva kehittäjä Meteorin, sekä Ethereumin älykkäiden sopimusten parissa. Minulla ei ole valtavasti kokemusta kummastakaan, eli voin korkeintaan opastaa sinut alkuun.
 
 Tämä ohje on lähinnä kehitystä ja prototyyppisovellusta varten. Neuvon sinulle, miten saat Ethereum-testiverkon käynnistymään paikallisella koneellasi.
