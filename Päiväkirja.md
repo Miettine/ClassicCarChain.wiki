@@ -117,6 +117,11 @@ Olisi melko tärkeä ymmärtää miten haen smart contractin tietoja ja miten vu
 
 - Panostetaan sitten siihen käyttöliittymään. Tavoitteena tehdä Meteoriin koodia, jolla pystyy lähettämään maksutapahtumia ketjuun.
 
+Tee:
+- Esitä tapahtumat meteor-käyttöliittymässä
+- kutsu funktiotia tileillä
+- 
+
 ### 21.	Muuta (muutokset ja ongelmat)
 
 
