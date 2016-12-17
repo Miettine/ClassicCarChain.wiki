@@ -86,3 +86,39 @@ Olisi melko tärkeä ymmärtää miten haen smart contractin tietoja ja miten vu
 - Älykkäiden sopimusten testaus on yksinkertaisesti liian hidasta. Lohkon tiivisteen laskeminen kestää koneellani 15 minuuttia. Sain Junction Hackathonissa vinkin ohjelmasta [TestRPC](https://github.com/ethereumjs/testrpc), Node-palvelimella pyörivä ohjelma, jolla voi mukailla Ethereum-verkon toimintaa. Asennus hieman hankalaa ja monimutkaista Windowsilla, kun täytyy asentaa paljon tavaraa mitä ei Windowsissa ole out-of-the-box. Tätä kirjoittaessa odotan asennuksen päättymistä. Toivottavasti onnistuu...
 
 ---
+
+### 19.	Työn yleistilanne ja edistyminen (5. - 18.12.2016)
+
+- Sain testRPC:n ja truffle-sovelluskehyksen toimimaan. Pääsin hyvään alkuun testien kirjoittamisessa.
+
+####  Välipalaverimuistio 15.12.2016
+
+- Permission based ketju? Saanko sovelluksen sellaiseen? Mikä se tarkkaan ottaen on? Ymmärrän, että voin tehdä 
+
+- Selitä sovelluksen perusidea esimerkiksi 
+
+- Voit ehkä tehdä niin, että porttaat vaatimusdokumentin ja lähtötietomuistion md-tiedostoksi, niin niitä on helpompi lukea. Markolla ei auennut 
+
+- Sovi palaveri tammikuun lopulle. Alustava aika voisi olla 31.1.2017
+
+- Panosta UI. Lohkojen tiedot. Vuorovaikuta ketjun kanssa. Sopimuksen eventit on tärkeä näyttää.
+
+- Ohjeet READMEhen miten systeemin saa omalle koneelle. Tavoitteena on saada tämä työ HILLA-ohjelman lohkoketju showroomiin pyörimään läppärille.
+
+- Älä ressaa palvelimesta. Tärkeintä että pyörii yhdellä koneella.
+
+- Älä murehdi siitä, että lisäisit monta autoa samaan sopimukseen. Yksi sopimus, yksi auto, on riittävä.
+
+- Kuvakaappaukset ystävälliseen muotoon wikiin. Kun saat käyttöliittymän edustavaan kuntoon, jaa kuvakaappaukset porukalle.
+
+- Varaa kunnolla aikaa kirjalliselle työlle. Älä ali-arvioi työtaakkaa.
+
+### 20.	Alkavan jakson (19.12.2016 - 1.1.2017) suunnitellut työt/tehtävät
+
+- Panostetaan sitten siihen käyttöliittymään. Tavoitteena tehdä Meteoriin koodia, jolla pystyy lähettämään maksutapahtumia ketjuun.
+
+### 21.	Muuta (muutokset ja ongelmat)
+
+
+
+---
