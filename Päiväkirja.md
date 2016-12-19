@@ -93,11 +93,11 @@ Olisi melko tärkeä ymmärtää miten haen smart contractin tietoja ja miten vu
 
 ####  Välipalaverimuistio 15.12.2016
 
-- Permission based ketju? Saanko sovelluksen sellaiseen? Mikä se tarkkaan ottaen on? Ymmärrän, että voin tehdä 
+- Permission based ketju? Saanko sovelluksen sellaiseen? Mikä se tarkkaan ottaen on? Ymmärrän, että voin tehdä geth-solmun, jossa on vain yksi vertainen (peer) laskemassa tiivisteitä. En ole varma millaisen internet-palveluntarjoajan vaadin, jotta saisin tällaisen verkon pystyyn.
 
-- Selitä sovelluksen perusidea esimerkiksi 
+- Selitä sovelluksen perusidea esimerkiksi Powerpoint-slaideilla. Nykyinen vaatimusmäärittely on vain blokki tekstiä.
 
-- Voit ehkä tehdä niin, että porttaat vaatimusdokumentin ja lähtötietomuistion md-tiedostoksi, niin niitä on helpompi lukea. Markolla ei auennut 
+- Voit ehkä tehdä niin, että porttaat vaatimusdokumentin ja lähtötietomuistion md-tiedostoksi, niin niitä on helpompi lukea. Markolla ei auennut word-tiedostot jostain syystä.
 
 - Sovi palaveri tammikuun lopulle. Alustava aika voisi olla 31.1.2017
 
@@ -123,6 +123,22 @@ Tee:
 - 
 
 ### 21.	Muuta (muutokset ja ongelmat)
+
+---
+
+### 22.	Työn yleistilanne ja edistyminen (19.12.2016 - 1.1.2017)
+
+- 
+
+### 23.	Alkavan jakson (2. - 15.1.2017) suunnitellut työt/tehtävät
+
+- Test-driven development lentää mäkeen.
+
+### 24.	Muuta (muutokset ja ongelmat)
+
+- Miksi minä teen testejä? Tämä alkaa tuntua turhan vaivalloiselta. Koodi on järkyttävää sotkua, ja testien testaamiseen ja ongelmien ratkaisuun kuluu tunteja. Siinä ajassa saisin projektin hyväksi hyödyllisiä aikaansaannoksia. Entä jos vain tekisin Meteoriin funktioita, jotka osaavat puhua TestRPC:lle? Voisin helposti testata ohjelmia selaimessa. 
+
+- Voin varmasti käyttää trufflea sopimusten sijoittamiseen testRPC:hen.
 
 
 
