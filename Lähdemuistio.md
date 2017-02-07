@@ -214,5 +214,12 @@ Mite kutsua struct arrayta?
 https://internethealthreport.org/v01/stories/building-a-better-blockchain/
 
 ---
+
 Huoltotiedoista
 https://www.theseus.fi/bitstream/handle/10024/84620/Reponen_Timo.pdf.pdf?sequence=1
+
+---
+
+http://ethereum.stackexchange.com/questions/1617/is-it-impossible-to-use-an-array-of-strings-as-the-argument-to-solidity-function
+
+Mainiota. Taisi tulla mutka matkaan... Saisikohan tämän jotenkin tehtyä...
