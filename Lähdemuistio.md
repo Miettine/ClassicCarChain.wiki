@@ -213,3 +213,6 @@ Mite kutsua struct arrayta?
 
 https://internethealthreport.org/v01/stories/building-a-better-blockchain/
 
+---
+Huoltotiedoista
+https://www.theseus.fi/bitstream/handle/10024/84620/Reponen_Timo.pdf.pdf?sequence=1
