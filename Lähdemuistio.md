@@ -190,3 +190,26 @@ Joku kyseli, miten saada tehtyä funktiokutsuja Ethereum-lohkoketjuun.
 http://ethereum.stackexchange.com/questions/234/what-is-an-abi-and-why-is-it-needed-to-interact-with-contracts
 
 http://truffleframework.com/docs/getting_started/contracts
+
+---
+
+Moduli suunnittelutapa
+
+https://addyosmani.com/resources/essentialjsdesignpatterns/book/#modulepatternjavascript
+
+---
+
+Arraysta jäsenen postaminen.
+
+http://ethereum.stackexchange.com/questions/1527/how-to-delete-an-element-at-a-certain-index-in-an-array
+
+---
+
+http://ethereum.stackexchange.com/questions/3114/calling-public-array-of-structs-using-web3
+
+Mite kutsua struct arrayta?
+
+---
+
+https://internethealthreport.org/v01/stories/building-a-better-blockchain/
+

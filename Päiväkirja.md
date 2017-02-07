@@ -140,6 +140,81 @@ Tee:
 
 - Voin varmasti käyttää trufflea sopimusten sijoittamiseen testRPC:hen.
 
+---
+
+### 25.	Työn yleistilanne ja edistyminen (2. - 15.1.2017)
+
+- 
+
+### 26.	Alkavan jakson (16. - 29.1.2017) suunnitellut työt/tehtävät
+
+- Lähetä tilaajille ja ohjaajalle kuvakaappauksia edistymisestä.
+
+- Kokoa ryhmä palaveriin ja esittele sovellus.
+
+### 27.	Muuta (muutokset ja ongelmat)
+
+---
+
+
+### 28.	Työn yleistilanne ja edistyminen (16. - 29.1.2017) 
+
+- Muuttujien haku sopimuksesta reaktiivisesti käyttöliittymään.
+
+- Funktioiden kutsu sopimuksesta.
+
+- Alan tulla hyvin sinuiksi Meteorin ja javascriptin kanssa. Koodin vääntäminen alkaa todella sujua.
+
+### 29.	Alkavan jakson (30.1. - 12.2.2017)  suunnitellut työt/tehtävät
+
+- Näytä kaikki eventit käyttöliittymässä.
+
+- History-näkymässä eventtityyppien suodattaminen ruksaamalla täppiä
+
+-History-näkymässä sortteerauksen tyypin muuttaminen "järjestele event-tyypin mukaan" tai "järjestele aikajärjestykseen"
+
+- Panosta layoutiin. Tee siedettävän näköinen käyttöliittymä
+
+### 30.	Muuta (muutokset ja ongelmat)
+
+- Valitettavasti työssä on vielä monta oleellista ominaisuutta tekemättä. Kaiken lisäksi käyttöliittymä on surkea, enkä ole kuin vasta aloittanut kirjallisen työn tekemistä. Toivottavasti ehdin tekemään hyvän työn. En haluaisi että tästä jää mitään puolivalmiiksi.
+
+  Transaction: 0x0a717d73524f75dc922a14328ae1c2ad5a4e33492786af0f434837aabd3949c9
+  Gas usage: 0x015f90
+  Block Number: 0x2f
+  Block Time: Fri Jan 27 2017 14:41:39 GMT+0200 (FLE Standard Time)
+  Runtime Error: out of gas
+
+- Tuli paha virheilmoitus, mutta onneksi löysin ratkaisun nopeasti. Tällaiseen olisi voinut jäädä jumiin jopa viikkokausiksi.
+
+---
+
+### Palaverimuistio 7.2.2017
+
+#### Valmistautuminen: tavoitteiden prioriteetit
+
+- Miten tärkeä on kirjallinen työ? Voinko enemmän panostaa ohjelmistoon? Onko sivumäärä vaatimusta?
+
+- Käyttöliittymä vs back-end. Jos toivotaan esim eri lomaketta huoltotiedoille, niin se kehitysaika on sitten pois käyttöliittymästä.
+
+- Powerpoint-esitys järjestelmän toiminnasta. Miten tärkeä?
+
+- Highlightien kategorisointi: "Asiantuntija-arvio" ja "huoltotiedot". Asiantuntija-arvio on helpompi tehdä, periaatteessa olen tehnyt jo, sillä se ei vaadi muuta kuin vain "kommentti"-kentän. Huoltotiedot ovat vähän hankalia, koska kenttiä voi olla monia. En ole autoihminen, enkä tiedä mitään auton huollosta.
+
+- Spämmin esto. Tein tätä varten sopimukseen "Highlight request rights" ja "Strict Highlight mode"
+
+- Tinkimis mahdollisuus highlight-pyyntöjen kanssa.
+
+- Contract-välilehdessä oikeaan laitaan kuva lohkoista. Lohkosta klikkaamalla hypätään Blockchain-välilehteen
+
+- Tapahtumien suodatus ja järjestely, joko tyypin mukaan tai aikajärjestykseen. Voi olla vähän haastava, mutta parantaisi käytettävyyttä.
+
+- Nyt aikaleimat ovat kokonaislukuna. Täytyisi muuntaa päivämääräksi. (Onkohan tää helppoa?)
+
+
+#### Johtopäätökset
+
 
 
 ---
+
