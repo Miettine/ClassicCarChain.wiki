@@ -213,3 +213,6 @@ Mite kutsua struct arrayta?
 
 https://internethealthreport.org/v01/stories/building-a-better-blockchain/
 
+---
+
+Javascript perintä

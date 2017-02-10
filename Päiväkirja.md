@@ -171,7 +171,7 @@ Tee:
 
 - History-näkymässä eventtityyppien suodattaminen ruksaamalla täppiä
 
--History-näkymässä sortteerauksen tyypin muuttaminen "järjestele event-tyypin mukaan" tai "järjestele aikajärjestykseen"
+- History-näkymässä sortteerauksen tyypin muuttaminen "järjestele event-tyypin mukaan" tai "järjestele aikajärjestykseen"
 
 - Panosta layoutiin. Tee siedettävän näköinen käyttöliittymä
 
@@ -193,15 +193,13 @@ Tee:
 
 #### Valmistautuminen: tavoitteiden prioriteetit
 
-- Miten tärkeä on kirjallinen työ? Voinko enemmän panostaa ohjelmistoon? Onko sivumäärä vaatimusta?
+- Miten tärkeä on kirjallinen työ? Onko sivumäärä vaatimusta?
 
 - Käyttöliittymä vs back-end. Jos toivotaan esim eri lomaketta huoltotiedoille, niin se kehitysaika on sitten pois käyttöliittymästä.
 
 - Powerpoint-esitys järjestelmän toiminnasta. Miten tärkeä?
 
 - Highlightien kategorisointi: "Asiantuntija-arvio" ja "huoltotiedot". Asiantuntija-arvio on helpompi tehdä, periaatteessa olen tehnyt jo, sillä se ei vaadi muuta kuin vain "kommentti"-kentän. Huoltotiedot ovat vähän hankalia, koska kenttiä voi olla monia. En ole autoihminen, enkä tiedä mitään auton huollosta.
-
-- Spämmin esto. Tein tätä varten sopimukseen "Highlight request rights" ja "Strict Highlight mode"
 
 - Tinkimis mahdollisuus highlight-pyyntöjen kanssa.
 
@@ -211,10 +209,25 @@ Tee:
 
 - Nyt aikaleimat ovat kokonaislukuna. Täytyisi muuntaa päivämääräksi. (Onkohan tää helppoa?)
 
+- Spämmin esto. Tein tätä varten sopimukseen "Highlight request rights" ja "Strict Highlight mode"
 
 #### Johtopäätökset
 
+28.2. palaveri klo 8-9
 
+14.3. demo
+klo 9-13
+Tellus
+
+Keskity demoon!
+
+Tee huoltotiedot
+
+Pitää mennä jakeluun lohkoketjun idea.
+
+Panosta yksinkertaisuuteen. Ei mitään ihmeellisiä admin-toimintoja.
+
+Mitkä maksutapahtumat kuuluvat mihinkin lohkoihin. Olisi hyvä onnistua kuvaamaan tämä.
 
 ---
 
