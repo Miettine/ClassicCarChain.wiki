@@ -231,3 +231,14 @@ Mitkä maksutapahtumat kuuluvat mihinkin lohkoihin. Olisi hyvä onnistua kuvaama
 
 ---
 
+### 31.	Työn yleistilanne ja edistyminen (30.1. - 12.2.2017) 
+
+- 
+
+### 32.	Alkavan jakson (13. - 26.2.2017)  suunnitellut työt/tehtävät
+
+- 
+
+### 33.	Muuta (muutokset ja ongelmat)
+
+- 
