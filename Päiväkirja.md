@@ -241,4 +241,109 @@ Mitkä maksutapahtumat kuuluvat mihinkin lohkoihin. Olisi hyvä onnistua kuvaama
 
 ### 33.	Muuta (muutokset ja ongelmat)
 
+	C# pseudo-code
+	/// returns: if highlight with given id exists.
+	public bool GetHighlight(int _id, out Highlight _highlight){
+		if (!exists) {
+			_highlight = null; //What if type is not nullable?
+			return false
+		}
+		_highlight = highlight;
+		return true;
+	}
+	
+- Miten solidityssä?
+	
+	
+	
+	HighlightExists (uint _id) private returns(bool _exists){
+		if (exists){
+			return true;
+		}
+		return false;
+	}
+	
+	GetHighlight() public returns (a bunch of parameters){
+	
+	}
+	
+---
+
+
+### 34.	Työn yleistilanne ja edistyminen (13. - 26.2.2017)  
+
+- Tein kokeilun Ethereum Walletilla, jossa laitoin testiverkkoon eräänlaisen testisopimuksen, joka toimii samaan tapaan kuin nykyinen suunnitelmani Classic Car Chain -sovelluksen kehitykselle. Lisäsin verkkoon seuraavan sopimuksenm joka kykenee tekemään toisen olion orjakseen, jota master-sovellus hallitsee:
+
+pragma solidity ^0.4.8;
+
+contract Master {
+    
+    Slave slave;
+	
+	address public slaveAddres;
+	
+	uint public slaveNumber=0;
+    
+    function Master(){
+        slave = new Slave(this, 999);
+		slaveAddres = slave;
+		
+		slaveText=slave.GetNumber();
+    }
+    
+    function ChangeSlaveNumber(uint _num){
+        slave.SetNumber( _num);
+		slaveText=slave.GetNumber();
+    }
+    
+}
+
+contract Slave {
+    
+    address public master;
+    uint public number ;
+    
+    function Slave(address _master,uint _num) {
+        master=_master;
+        number=_num;
+        
+    }
+	
+    function SetNumber(uint _num){
+        if (msg.sender==master) {
+            
+            number=_num;
+        }
+    }
+	
+	function GetNumber() public returns (uint) {
+		return number;
+	}
+}
+
+Toteutin kokeen seuraavalla tavalla:
+
+1. Laitoin sopimuksen testiverkkoon, jossa laitoin siihen konstruktorissa luvun 999.
+2. Kutsuin Masterin funktiota SetSlaveNumber, jossa asetin luvuksi 42.
+=> Luku orjassa vaihtui, koe onnistui
+3. Kutsuin orjasopimuksessa itsessään funktiota SetNumber, jossa yritin asettaa luvuksi 23.
+=> Luku ei vaihtunut, näin kuului tapahtua, koe onnistui.
+
+Tässä meni hyvin kauan, sillä testiverkko on hidas toimimaan koneellani.
+
+- Olen kokenut Solidity-kielen ja Ethereum-virtuaalikoneen tekniset rajoitteet varsin ärsyttäviksi. En voi kutsua Solidity-funktiolla string-tyyppistä funktiota joka on toisessa sopimuksessa, null-käsitettä ei ole olemassakaan, mapping-tietorakenteessa ei ole funktiota jolla saa kaikki arvot ulos sieltä, sopimuksessa ei voi olla kuin yksi konstruktori,
+
+### 35.	Alkavan jakson (27. -) suunnitellut työt/tehtävät
+
 - 
+
+### 36.	Muuta (muutokset ja ongelmat)
+
+- http://ethereum.stackexchange.com/questions/6975/type-inaccessible-dynamic-type-is-not-implicitly-convertible
+
+Ei ole mahdollista kutsua string-funktiota ethereum-virtuaalikoneella. Eli et voi hakea sopimuksella string-tyyppistä muuttujaa toisesta sopimuksesta. Voi olla ongelmallista, mutta luulen että voin pelata tämänkin rajoituksen ympäri. Minun ehkä ei tarvite kutsua string-funktioita.
+
+- http://solidity.readthedocs.io/en/develop/frequently-asked-questions.html#if-you-issue-a-call-for-an-array-it-is-possible-to-retrieve-the-whole-array-or-must-you-write-a-helper-function-for-that
+
+Uusi mutka matkaan. Eli nyt täytyy tehdä myös kokonaislukumuuttuja array:lle oma hakufunktio. Onpa kyllä hieman rasittavaa...
+
