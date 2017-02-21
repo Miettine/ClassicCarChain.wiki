@@ -331,11 +331,11 @@ Toteutin kokeen seuraavalla tavalla:
 
 Tässä meni hyvin kauan, sillä testiverkko on hidas toimimaan koneellani.
 
-- Olen kokenut Solidity-kielen ja Ethereum-virtuaalikoneen tekniset rajoitteet varsin ärsyttäviksi. En voi kutsua Solidity-funktiolla string-tyyppistä funktiota joka on toisessa sopimuksessa, null-käsitettä ei ole olemassakaan, mapping-tietorakenteessa ei ole funktiota jolla saa kaikki arvot ulos sieltä, sopimuksessa ei voi olla kuin yksi konstruktori,
+- Olen kokenut Solidity-kielen ja Ethereum-virtuaalikoneen tekniset rajoitteet varsin ärsyttäviksi. En voi kutsua Solidity-funktiolla string-tyyppistä funktiota joka on toisessa sopimuksessa, null-käsitettä ei ole olemassakaan, mapping-tietorakenteessa ei ole funktiota jolla saa kaikki arvot ulos sieltä, sopimuksessa ei voi olla kuin yksi konstruktori, et voi saada ethereumissa olevaa taulukkoa javascriptillä...
 
-### 35.	Alkavan jakson (27. -) suunnitellut työt/tehtävät
+### 35.	Alkavan jakson (27.2. - 12.3.2017) suunnitellut työt/tehtävät
 
-- 
+- Demo 14.3. Tee esittelykelpoinen versio ennen sitä!
 
 ### 36.	Muuta (muutokset ja ongelmat)
 
