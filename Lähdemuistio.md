@@ -223,3 +223,15 @@ https://www.theseus.fi/bitstream/handle/10024/84620/Reponen_Timo.pdf.pdf?sequenc
 http://ethereum.stackexchange.com/questions/1617/is-it-impossible-to-use-an-array-of-strings-as-the-argument-to-solidity-function
 
 Mainiota. Taisi tulla mutka matkaan... Saisikohan tämän jotenkin tehtyä...
+
+---
+
+https://stijndewitt.com/2014/01/26/enums-in-javascript/
+
+enumeraattorit javascriptissä
+
+---
+
+https://www.smashingmagazine.com/2012/11/writing-fast-memory-efficient-javascript/
+
+Kannattaa lukea. Vaikuttaa mielenkiintoiselta.

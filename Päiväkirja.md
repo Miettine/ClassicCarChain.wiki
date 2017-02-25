@@ -347,3 +347,6 @@ Ei ole mahdollista kutsua string-funktiota ethereum-virtuaalikoneella. Eli et vo
 
 Uusi mutka matkaan. Eli nyt täytyy tehdä myös kokonaislukumuuttuja array:lle oma hakufunktio. Onpa kyllä hieman rasittavaa...
 
+- http://ethereum.stackexchange.com/questions/1932/can-a-library-function-operating-on-a-struct-work-for-non-storage-structs
+
+Uusi rajoite: Ei voi käsitellä memory structeja kirjastofunktiolla? Eikö? Ymmärsin että olen ehkä jo tehnyt niin. Ehkä ei koske minua, koska käytän internal-keywordia.
