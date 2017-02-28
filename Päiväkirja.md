@@ -386,6 +386,7 @@ Uusi rajoite: Ei voi käsitellä memory structeja kirjastofunktiolla? Eikö? Ymm
 
 ### 37.	Työn yleistilanne ja edistyminen (27.2. - 12.3.2017)
 
+- Nyt oikeesti olisi hyvä idea ottaa grafiikka työn alle. Kokeile sitä DappStylesia!
 
 ### 38.	Alkavan jakson (13.3.2017 - ) suunnitellut työt/tehtävät
 
