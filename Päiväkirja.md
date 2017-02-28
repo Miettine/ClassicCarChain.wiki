@@ -335,6 +335,8 @@ Tässä meni hyvin kauan, sillä testiverkko on hidas toimimaan koneellani.
 
 ### 35.	Alkavan jakson (27.2. - 12.3.2017) suunnitellut työt/tehtävät
 
+- Jonkinlainen raakaversio huoltotiedoista.
+
 - Demo 14.3. Tee esittelykelpoinen versio ennen sitä!
 
 ### 36.	Muuta (muutokset ja ongelmat)
@@ -350,3 +352,43 @@ Uusi mutka matkaan. Eli nyt täytyy tehdä myös kokonaislukumuuttuja array:lle 
 - http://ethereum.stackexchange.com/questions/1932/can-a-library-function-operating-on-a-struct-work-for-non-storage-structs
 
 Uusi rajoite: Ei voi käsitellä memory structeja kirjastofunktiolla? Eikö? Ymmärsin että olen ehkä jo tehnyt niin. Ehkä ei koske minua, koska käytän internal-keywordia.
+
+---
+
+
+# Palaverimuistio 28.2.2017
+
+- Demo siirtyi 4.4.
+
+-Seuraava palaveri ti 21.3. Cavessa klo 9-10.
+
+- Tarjousten tekeminen sopimuksessa. Maksaa pari euroa/tarjous, niin spämmi estetään.
+
+- Loppuun asti huoltotiedot. On ok, jos vain 5.
+
+- Vaikeuta "give ownership away"
+
+- Nimikyltti jonnekin näkyviin, mikä auton malli on kyseessä.
+
+- Kuvaus tekstikenttä auton tiedoille.
+
+- Demoa varten, varaudu vastaamaan kysymyksiin minkälaista oli työskennellä Ethereumilla.
+
+- Fiksu idea lisätä oppariin oma kappale Solidity-kielen rajoituksista.
+
+- Isonna fonttia
+
+- Korjaa bugi, jossa pystyt lähettämään oikeudet tyhjälle osoitteelle. (Korjaantunee samalla kun teet tarjousten tekoa)
+
+- Palaverin aikana keksin spontaanisti idean: sopimuksen osoitteen voisi ottaa urlista!
+
+---
+
+### 37.	Työn yleistilanne ja edistyminen (27.2. - 12.3.2017)
+
+
+### 38.	Alkavan jakson (13.3.2017 - ) suunnitellut työt/tehtävät
+
+- Demo 14.3. Tee esittelykelpoinen versio ennen sitä!
+
+### 39.	Muuta (muutokset ja ongelmat)
