@@ -364,7 +364,7 @@ Uusi rajoite: Ei voi käsitellä memory structeja kirjastofunktiolla? Eikö? Ymm
 
 - Tarjousten tekeminen sopimuksessa. Maksaa pari euroa/tarjous, niin spämmi estetään.
 
-- Loppuun asti huoltotiedot. On ok, jos vain 5.
+- Loppuun asti huoltotiedot. On ok, jos vain 5. Tee ne rastiruutuun käyttöliittymässä. Se on ihan jees käyttöliittymä.
 
 - Vaikeuta "give ownership away"
 
@@ -388,8 +388,14 @@ Uusi rajoite: Ei voi käsitellä memory structeja kirjastofunktiolla? Eikö? Ymm
 
 - Nyt oikeesti olisi hyvä idea ottaa grafiikka työn alle. Kokeile sitä DappStylesia!
 
-### 38.	Alkavan jakson (13.3.2017 - ) suunnitellut työt/tehtävät
+### 38.	Alkavan jakson (13. - 26.3.2017) suunnitellut työt/tehtävät
 
-- Demo 14.3. Tee esittelykelpoinen versio ennen sitä!
+- Demo 4.4. Tee esittelykelpoinen versio ennen sitä!
+
+- Varmaan hyödyllistä tehdä eventtien ja highlightien suodattamista ja järjestelyä varten minimongo local collectioneja https://guide.meteor.com/collections.html . 
+
+- Voisin jo ruveta tekemään kirjallista työtä
 
 ### 39.	Muuta (muutokset ja ongelmat)
+
+- 
