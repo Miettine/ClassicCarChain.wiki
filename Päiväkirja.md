@@ -388,6 +388,10 @@ Uusi rajoite: Ei voi käsitellä memory structeja kirjastofunktiolla? Eikö? Ymm
 
 - Nyt oikeesti olisi hyvä idea ottaa grafiikka työn alle. Kokeile sitä DappStylesia!
 
+- Kokeilin dapp-stylesia. Kyllä tämänkin käyttö tulee olemaan työlästä, mutta uskon että vähemmän vaivaa kuin itse ruveta css:ää vääntämään nollakokemuksella.
+
+- Jeah! Sain haettua sopimuksen osoitteen urlista!
+
 ### 38.	Alkavan jakson (13. - 26.3.2017) suunnitellut työt/tehtävät
 
 - Demo 4.4. Tee esittelykelpoinen versio ennen sitä!
@@ -398,4 +402,5 @@ Uusi rajoite: Ei voi käsitellä memory structeja kirjastofunktiolla? Eikö? Ymm
 
 ### 39.	Muuta (muutokset ja ongelmat)
 
-- 
+- https://forum.ethereum.org/discussion/1995/iterating-mapping-types 
+Se, että mapping-tietorakennetta ei voi iteroida, aiheuttaa minulle paljon pään vaivaa. Joudun loppujen lopuksi tekemään tämän kaltaisen tietorakenteen sekä highlighteille että tarjouspyynnöille.
