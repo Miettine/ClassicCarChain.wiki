@@ -406,3 +406,24 @@ Uusi rajoite: Ei voi käsitellä memory structeja kirjastofunktiolla? Eikö? Ymm
 Se, että mapping-tietorakennetta ei voi iteroida, aiheuttaa minulle paljon pään vaivaa. Joudun loppujen lopuksi tekemään tämän kaltaisen tietorakenteen sekä highlighteille että tarjouspyynnöille.
 
 - Hieman huolestuttava löytö oli, että olen ajanseurannan mukaan kuluttanut projektiin 230 tuntia, kun 10 opintopisteen tavoite on 270. Ja tämän lisäksi ohjelmointityön käyttötapauksissa on vielä jonkin verran tekemistä. En ole varma miten paljon aikatavoitteesta jää kirjallisen työn teolle. Ainakaan ajanseurantani ei ole ollut kovin tarkkaa, joten kirjatut tunnit eivät välttämättä vastaa todellisuutta.
+
+---
+
+## Palaverimuistio 21.3.2017
+
+- Korjaa eventit perjantain demoa varten
+
+- Aloita tekemään kirjallista työtä. Sekin on tärkeä.
+
+#### 2vkon päästä demoa varten:
+
+- Älä välitä huoltotiedoista. Ne eivät ole niin tärkeitä.
+
+- Logot yläkulmaan (Hilla.center löytää).
+
+#### Omat muistiot:
+
+- Päivitä readme:tä, miten ketjun saa pystyyn.
+
+- Laita Markolle ne screenshotit.
+---
