@@ -404,3 +404,5 @@ Uusi rajoite: Ei voi käsitellä memory structeja kirjastofunktiolla? Eikö? Ymm
 
 - https://forum.ethereum.org/discussion/1995/iterating-mapping-types 
 Se, että mapping-tietorakennetta ei voi iteroida, aiheuttaa minulle paljon pään vaivaa. Joudun loppujen lopuksi tekemään tämän kaltaisen tietorakenteen sekä highlighteille että tarjouspyynnöille.
+
+- Hieman huolestuttava löytö oli, että olen ajanseurannan mukaan kuluttanut projektiin 230 tuntia, kun 10 opintopisteen tavoite on 270. Ja tämän lisäksi ohjelmointityön käyttötapauksissa on vielä jonkin verran tekemistä. En ole varma miten paljon aikatavoitteesta jää kirjallisen työn teolle. Ainakaan ajanseurantani ei ole ollut kovin tarkkaa, joten kirjatut tunnit eivät välttämättä vastaa todellisuutta.
