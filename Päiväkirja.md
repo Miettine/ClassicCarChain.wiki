@@ -400,6 +400,16 @@ Uusi rajoite: Ei voi käsitellä memory structeja kirjastofunktiolla? Eikö? Ymm
 
 - Voisin jo ruveta tekemään kirjallista työtä
 
+- Tee templaatti sille osoite+identicon -kombolle, niin saat vähennettyä toistuvia merkintöjä html:ssä.
+
+- Korjaa sopimuskoodissa highlightrequest maksu.
+
+- Lisää reasonForDeletion-tekstikenttä. Back end toimii, en vain ole malttanut tehdä clientiin tekstikenttää.
+
+- Olisiko jo viimein aika tehdä niitä laatikoita ja layouteja?
+
+- Tee highlighteihin liittyviin eventeihin käyttöliittymässä indikointi siitä, onko omistaja tehnyt ne.
+
 ### 39.	Muuta (muutokset ja ongelmat)
 
 - https://forum.ethereum.org/discussion/1995/iterating-mapping-types 
