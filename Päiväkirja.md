@@ -436,4 +436,17 @@ Se, että mapping-tietorakennetta ei voi iteroida, aiheuttaa minulle paljon pä�
 - Päivitä readme:tä, miten ketjun saa pystyyn.
 
 - Laita Markolle ne screenshotit.
+
 ---
+
+### 40.	Työn yleistilanne ja edistyminen (27.3. - 9.4.2017)
+
+-
+
+### 41.	Alkavan jakson (10. - 23.4.2014) suunnitellut työt/tehtävät
+
+- Tavoitteena olisi, että kirjallinen työ olisi noin puolet valmis.
+
+### 42.	Muuta (muutokset ja ongelmat)
+
+http://ethereum.stackexchange.com/questions/3649/how-to-transfer-ether-between-accounts-in-solidity
