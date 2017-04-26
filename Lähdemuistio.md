@@ -235,3 +235,8 @@ enumeraattorit javascriptissä
 https://www.smashingmagazine.com/2012/11/writing-fast-memory-efficient-javascript/
 
 Kannattaa lukea. Vaikuttaa mielenkiintoiselta.
+---
+
+https://letstalkpayments.com/public-and-private-blockchain-concepts-and-examples/
+
+public/private blockchain. Myös jännä maininta amazonin ja muiden korporaatioiden bitcoin-käytöstä.
