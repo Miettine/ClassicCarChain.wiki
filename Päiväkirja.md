@@ -443,7 +443,7 @@ Se, että mapping-tietorakennetta ei voi iteroida, aiheuttaa minulle paljon pä�
 
 -
 
-### 41.	Alkavan jakson (10. - 23.4.2014) suunnitellut työt/tehtävät
+### 41.	Alkavan jakson (10. - 23.4.2017) suunnitellut työt/tehtävät
 
 - Tavoitteena olisi, että kirjallinen työ olisi noin puolet valmis.
 
