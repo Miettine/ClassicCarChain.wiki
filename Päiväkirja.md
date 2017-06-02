@@ -54,7 +54,6 @@
 -	Sprint 2 deadline on: 16.12.2016. Älä unohda. Tarkoitukseni oli kutsua porukka kokoon Joulukuussa, ennen lomia.
 -   Teen vielä tutoriaaleja ohjeiden pohjalta Tämän jälkeen aloitan oman, lohkoketjuihin liittymättömän yksinkertaisen Meteor-sovelluksen. Sen jälkeen teen Ethereumia hyödyntävän Meteor-sovelluksen.
 
-
 ### 12.	Muuta (muutokset ja ongelmat)
 -   Olen päässyt Meteor-kehityksessä alkuun. Nyt kun piti ruveta tekemään jotain tämän Dapp-sovelluksen eteen, sormi meni suuhun. Teen lisää Meteor-tutoriaaleja, jotta oppisin Meteor-kehityksen. En voi tehdä omaa sovellustani ennen kuin kunnolla ymmärrän perusteet.
 
@@ -273,6 +272,7 @@ Mitkä maksutapahtumat kuuluvat mihinkin lohkoihin. Olisi hyvä onnistua kuvaama
 ### 34.	Työn yleistilanne ja edistyminen (13. - 26.2.2017)  
 
 - Tein kokeilun Ethereum Walletilla, jossa laitoin testiverkkoon eräänlaisen testisopimuksen, joka toimii samaan tapaan kuin nykyinen suunnitelmani Classic Car Chain -sovelluksen kehitykselle. Lisäsin verkkoon seuraavan sopimuksenm joka kykenee tekemään toisen olion orjakseen, jota master-sovellus hallitsee:
+
 
 pragma solidity ^0.4.8;
 
