@@ -255,3 +255,8 @@ http://proquest.safaribooksonline.com.ezp.oamk.fi:2048/search?q=ethereum
 http://proquest.safaribooksonline.com.ezp.oamk.fi:2048/book/programming/javascript/9781787122147
 
 Höh. Miksi en saanut lukea tätä kirjaa silloin kun aloitin?
+
+---
+
+http://proquest.safaribooksonline.com.ezp.oamk.fi:2048/book/web-development/ecommerce/9781491920480
+
