@@ -247,3 +247,9 @@ public/private blockchain. Myös jännä maininta amazonin ja muiden korporaatio
 https://www.youtube.com/watch?v=Fjhe0MVRHO4
 
 Buterin selittää asioita hajautetuista sovelluksista ja alustoista.
+
+---
+
+http://web.b.ebscohost.com.ezp.oamk.fi:2048/ehost/command/detail?sid=d2831d96-7c2c-416b-8aca-ddd45e1a26a1%40sessionmgr104&vid=11&hid=118
+
+Supporting adaptation of decentralized software based on application scenarios
