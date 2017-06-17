@@ -250,6 +250,8 @@ Buterin selittää asioita hajautetuista sovelluksista ja alustoista.
 
 ---
 
-http://web.b.ebscohost.com.ezp.oamk.fi:2048/ehost/command/detail?sid=d2831d96-7c2c-416b-8aca-ddd45e1a26a1%40sessionmgr104&vid=11&hid=118
+http://proquest.safaribooksonline.com.ezp.oamk.fi:2048/search?q=ethereum
 
-Supporting adaptation of decentralized software based on application scenarios
+http://proquest.safaribooksonline.com.ezp.oamk.fi:2048/book/programming/javascript/9781787122147
+
+Höh. Miksi en saanut lukea tätä kirjaa silloin kun aloitin?
