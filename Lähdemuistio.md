@@ -259,4 +259,8 @@ Höh. Miksi en saanut lukea tätä kirjaa silloin kun aloitin?
 ---
 
 http://proquest.safaribooksonline.com.ezp.oamk.fi:2048/book/web-development/ecommerce/9781491920480
+Melanie Swanin kirja Blockchain
+---
+
+
 
