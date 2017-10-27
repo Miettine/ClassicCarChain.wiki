@@ -130,7 +130,7 @@ Tämän katsoin viikkoja sitten. Mieleenpainuvin kohta oli lopussa, kun googlen 
 
 https://www.youtube.com/watch?v=gjwr-7PgpN8
 
-Lisää settiä Vitalik Buterinilta.
+Lisää settiä Vitalik Buterinilta. Selitetään Ethereumin taustoista ja historiasta.
 
 ---
 
